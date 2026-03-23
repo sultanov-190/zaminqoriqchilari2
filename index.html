@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Zamin Qo'riqchilari - Urganch ko'chalarini va tabiatini chiqindilardan tozalash uchun birlashgan yoshlar harakati.">
+    <title>Zamin Qo'riqchilari</title>
+    <!-- Add Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- 1. Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <i data-lucide="leaf" class="logo-icon"></i>
+                <span>Zamin Qo'riqchilari</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#about">Biz haqimizda</a>
+                <a href="#goals">Maqsadlarimiz</a>
+                <a href="#results">Natijalar</a>
+                <a href="#gallery">Galereya</a>
+                <a href="#leaderboard">Qahramonlar</a>
+                <a href="#faq">K.B.S</a>
+            </nav>
+
+            <a href="#join" class="btn btn-primary desktop-only">Safimizga qo'shil</a>
+
+            <button class="menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <button class="close-menu-btn" id="close-menu-btn"><i data-lucide="x"></i></button>
+        <nav class="mobile-nav">
+            <a href="#about" class="mobile-link">Biz haqimizda</a>
+            <a href="#goals" class="mobile-link">Maqsadlarimiz</a>
+            <a href="#results" class="mobile-link">Natijalar</a>
+            <a href="#gallery" class="mobile-link">Galereya</a>
+            <a href="#leaderboard" class="mobile-link">Qahramonlar</a>
+            <a href="#faq" class="mobile-link">K.B.S</a>
+            <a href="#join" class="btn btn-primary mobile-link"
+                style="margin-top: 20px; justify-content: center;">Safimizga qo'shil</a>
+        </nav>
+    </div>
+
+    <!-- 2. Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="../../.gemini/antigravity/brain/4aa2c784-dfa9-4d3c-8a9c-afae933824bc/hero_bg_1774180929601.png"
+                alt="Urganch manzarasi" loading="lazy">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="badge">Urganch, O'zbekiston</span>
+            <h1 class="hero-title">Zamin bizdan boshlanadi:<br><span class="highlight">Toza qadam, musaffo
+                    kelajak!</span></h1>
+            <p class="hero-text">Biz Urganch ko'chalarini va tabiatini chiqindilardan tozalash uchun birlashgan yoshlar
+                harakatimiz. Bizning haftalik aksiyalarimizda ishtirok eting va shahrimizni yanada go'zal qiling.</p>
+            <a href="#join" class="btn btn-glow">Safimizga qo'shil <i data-lucide="arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- 3. Asoschilar haqida -->
+    <section id="about" class="section founders-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Loyiha Asoschilari</h2>
+                <p>Biz shunchaki kuzatuvchi emas, harakatdagi yoshlarmiz. Maktabda olgan bilimlarimizni va kuchimizni
+                    ona shahrimiz Urganchni tozalashga sarflashga qaror qildik.</p>
+            </div>
+
+            <div class="founders-grid">
+                <!-- Founder 1 -->
+                <div class="founder-card glass-panel">
+                    <div class="founder-img">
+                        <img src="./photo_2025-12-12_20-47-23.jpg" alt="Sultanov Bunyod" loading="lazy">
+                    </div>
+                    <div class="founder-info">
+                        <h3>Sultanov Bunyod</h3>
+                        <span class="founder-role">Loyiha asoschisi</span>
+                        <p>Muhammad al-Xorazmiy nomidagi IT maktabi Urganch filiali 8-sinf o'quvchisi.</p>
+                    </div>
+                </div>
+                <!-- Founder 2 -->
+                <div class="founder-card glass-panel">
+                    <div class="founder-img">
+                        <img src="../../.gemini/antigravity/brain/4aa2c784-dfa9-4d3c-8a9c-afae933824bc/founder_javohir_1774181028181.png"
+                            alt="A. Javohir" loading="lazy">
+                    </div>
+                    <div class="founder-info">
+                        <h3>A. Javohir</h3>
+                        <span class="founder-role">Loyiha asoschisi</span>
+                        <p>Muhammad al-Xorazmiy nomidagi IT maktabi Urganch filiali 8-sinf o'quvchisi.</p>
+                    </div>
+                </div>
+                <!-- Founder 3 -->
+                <div class="founder-card glass-panel">
+                    <div class="founder-img"
+                        style="background: var(--gray-light); display: flex; align-items: center; justify-content: center;">
+                        <img src="./Muhammadyoqub.jpg" alt="Polvonov Muhammadyoqub" loading="lazy"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="founder-info">
+                        <h3>Polvonov Muhammadyoqub</h3>
+                        <span class="founder-role">Loyiha asoschisi</span>
+                        <p>Xiva shahar 12-son maktab o'quvchisi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Maqsadlarimiz -->
+    <section id="goals" class="section goals-section bg-gray">
+        <div class="container">
+            <div class="section-header">
+                <h2>Bizning Maqsadlarimiz</h2>
+                <p>Jamoamiz oldiga qo'yilgan aniq va natijali vazifalar</p>
+            </div>
+
+            <div class="goals-grid">
+                <div class="goal-card glass-panel-hover" id="goal-1">
+                    <div class="goal-icon">
+                        <i data-lucide="calendar-days"></i>
+                    </div>
+                    <h3>Haftalik tozalash</h3>
+                    <p>Xorazm viloyatidagi chiqindi to'plangan nuqtalarni har hafta jamoaviy tozalash va nazorat qilish.
+                    </p>
+                </div>
+                <div class="goal-card glass-panel-hover" id="goal-2">
+                    <div class="goal-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3>Shaxsiy namuna</h3>
+                    <p>Befarq bo'lmagan tengdoshlarimizni bir jamoaga birlashtirish va ularga namuna bo'lish.</p>
+                </div>
+                <div class="goal-card glass-panel-hover" id="goal-3">
+                    <div class="goal-icon">
+                        <i data-lucide="bar-chart-3"></i>
+                    </div>
+                    <h3>Shaffoflik</h3>
+                    <p>Qilingan har bir ishning natijasini (surat va videolar bilan) guruhda ochiq e'lon qilib borish.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Natijalar va Galereya -->
+    <section id="results" class="section results-section">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="0">0</div>
+                    <div class="stat-label">Yig'ilgan chiqindi (kg)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="0">0</div>
+                    <div class="stat-label">Tadbirlar soni</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="0">0</div>
+                    <div class="stat-label">Faol ko'ngillilar</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section bg-gray">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galereya</h2>
+                <p>Urganchimizdagi ijobiy o'zgarishlarga va qahramonlarimizga guvoh bo'ling</p>
+            </div>
+
+            <div class="comparison-slider" style="margin-bottom: 50px;">
+                <figure>
+                    <img src="../../.gemini/antigravity/brain/4aa2c784-dfa9-4d3c-8a9c-afae933824bc/gallery_after_1774181134461.png"
+                        alt="Tozalanganidan keyin" loading="lazy">
+                    <div id="divisor"></div>
+                </figure>
+                <div class="slider-hint">Farqni ko'rish uchun suring <i data-lucide="arrow-left-right"></i></div>
+                <img id="before-image"
+                    src="../../.gemini/antigravity/brain/4aa2c784-dfa9-4d3c-8a9c-afae933824bc/gallery_before_1774181060494.png"
+                    alt="Tozalanmasdan oldin" loading="lazy">
+                <input type="range" min="0" max="100" value="50" id="slider" oninput="moveDivisor()"
+                    aria-label="Comparison slider">
+            </div>
+
+            <div class="photo-grid">
+                <div class="photo-card">
+                    <img src="../../.gemini/antigravity/brain/4aa2c784-dfa9-4d3c-8a9c-afae933824bc/gallery_volunteers_1_1774182778800.png"
+                        alt="Volontyorlar tozalik jarayonida" loading="lazy">
+                </div>
+                <div class="photo-card">
+                    <img src="../../.gemini/antigravity/brain/4aa2c784-dfa9-4d3c-8a9c-afae933824bc/gallery_after_1774181134461.png"
+                        alt="Toza tabiat" loading="lazy">
+                </div>
+                <div class="photo-card">
+                    <img src="../../.gemini/antigravity/brain/4aa2c784-dfa9-4d3c-8a9c-afae933824bc/founder_javohir_1774181028181.png"
+                        alt="Yosh volontyorlarimiz" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Volunteers -->
+    <section id="leaderboard" class="section leaderboard-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hafta Qahramonlari</h2>
+                <p>O'tgan haftadagi eng faol volontyorlarimiz reytingi</p>
+            </div>
+            <div class="leaderboard-grid">
+                <div class="leader-card rank-2 glass-panel">
+                    <div class="rank-badge">#2</div>
+                    <div class="leader-avatar"><i data-lucide="user"></i></div>
+                    <h3>Madina R.</h3>
+                    <p>32 kg chiqindi</p>
+                </div>
+                <div class="leader-card rank-1 glass-panel highlight-border">
+                    <div class="rank-badge gold">#1</div>
+                    <div class="leader-avatar"><i data-lucide="star"></i></div>
+                    <h3>Alisher T.</h3>
+                    <p>45 kg chiqindi</p>
+                </div>
+                <div class="leader-card rank-3 glass-panel">
+                    <div class="rank-badge">#3</div>
+                    <div class="leader-avatar"><i data-lucide="user"></i></div>
+                    <h3>Jasur M.</h3>
+                    <p>28 kg chiqindi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners (Hozircha yashirin) -->
+    <!--
+    <section id="partners" class="section partners-section bg-gray">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 30px;">
+                <h2>Bizning Hamkorlar</h2>
+                <p>Loyihamizni qo'llab-quvvatlayotgan tashkilot va jamoalar</p>
+            </div>
+            <div class="partners-logo">
+                <a href="https://t.me/ecosaver" target="_blank" class="partner-item" style="text-decoration: none;">
+                    <i data-lucide="shield-check" class="partner-icon"></i>
+                    <span>Eco Saver Jamoasi</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ko'p Beriladigan Savollar</h2>
+                <p>Aksiyalarimiz haqida batafsil ma'lumot</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-btn">Aksiyaga qanday kiyimda kelish kerak? <i
+                            data-lucide="chevron-down"></i></button>
+                    <div class="faq-content">
+                        <p>Qulay va harakatlanish oson bo'lgan, kirlanishi ehtimoli bo'lgan sport kiyimlari tavsiya
+                            etiladi. Barcha himoya qopqoplari jamoa tomonidan beriladi.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">Yosh chegarasi bormi? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-content">
+                        <p>Aksiyalarimizda barcha yoshdagilar qatnashishi mumkin, lekin 12 yoshdan kichiklar ota-onalari
+                            kuzatuvida kelishlari so'raladi.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-btn">O'zim bilan nima olib kelishim kerak? <i
+                            data-lucide="chevron-down"></i></button>
+                    <div class="faq-content">
+                        <p>Faqatgina yaxshi kayfiyat va tabiatga bo'lgan mehrni! Qop, perchatka va boshqa kerakli
+                            anjomlar o'zimiz tomonidan ta'minlanadi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Form -->
+    <section id="join" class="section form-section">
+        <div class="container">
+            <div class="form-container glass-panel">
+                <div class="form-header">
+                    <h2>Zamin Qo'riqchilari safiga qabul</h2>
+                    <p>Tabiatni asrashga tayyormisiz? Ma'lumotlaringizni qoldiring va biz siz bilan bog'lanamiz.</p>
+                </div>
+
+                <form id="volunteer-form">
+                    <div class="form-group">
+                        <label for="name">Ism va Familiya</label>
+                        <input type="text" id="name" placeholder="Masalan: Alisher Valiyev" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefon raqami</label>
+                        <input type="tel" id="phone" placeholder="+998 90 123 45 67" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telegram">Telegram Username</label>
+                        <input type="text" id="telegram" placeholder="@username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Yoshingiz / Sinfingiz</label>
+                        <select id="age" required>
+                            <option value="">Tanlang...</option>
+                            <option value="6-7">6-7 sinf</option>
+                            <option value="8-9">8-9 sinf</option>
+                            <option value="10-11">10-11 sinf</option>
+                            <option value="student">Talaba</option>
+                            <option value="other">Boshqa</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="reason">Nega bizga qo'shilmoqchisiz?</label>
+                        <textarea id="reason" rows="4" placeholder="Maqsadingiz va fikrlaringiz haqida qisqacha..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Anketani yuborish <i data-lucide="send"></i></button>
+                    <div class="form-status" id="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <i data-lucide="leaf" class="logo-icon"></i>
+                <h2>Zamin Qo'riqchilari</h2>
+            </div>
+
+            <div class="social-links">
+                <a href="https://t.me/ecosaver" target="_blank" class="social-btn"><i data-lucide="send"></i>
+                    Telegram</a>
+                <a href="#" class="social-btn"><i data-lucide="instagram"></i> Instagram</a>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2026 Zamin Qo'riqchilari. Urganch shahrida mehr bilan tayyorlandi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Yuqoriga qaytish">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Initialize Lucide Icons & Custom Script -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
